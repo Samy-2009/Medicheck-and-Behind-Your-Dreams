@@ -7,4 +7,4 @@ Source archives exported from MIT App Inventor (`.aia`). Photos and block compen
 ## Author & Credits
 - **Samuel Ernesto López Viña** (GitHub: `Samy-2009`) — App development, blocks architecture, and AI integration. For *Medicheck*, developed collaboratively with two classmates at Colegio Americano de Tabasco.
 
-Note: API credentials from the original builds have been rotated/removed before publishing.
+Note: API credentials from the original builds have been removed before publishing.
