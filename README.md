@@ -1,2 +1,10 @@
 # Medicheck-and-Behind-Your-Dreams
-The uploades documents will have the .aia extension, since they were developed in MIT App Inventor. In the portfolio I uploades photos of the code, but if you would like to take a close look, you can download this docuuments and import them in MIT App Inventor.
+Source archives exported from MIT App Inventor (`.aia`). Photos and block compendiums are included in the portfolio, and these files can be downloaded and imported directly into MIT App Inventor for closer inspection.
+
+- `Medicheck.aia` — Smart classroom first-aid inventory, student profiles, and AI-assisted triage (Feria Maker; collaborative team project).
+- `Behind_your_Dreams.aia` — Earlier educational app featuring brain anatomy reference and the conversational Dreams Doctor module that informed Medicheck's AI workflow.
+
+## Author & Credits
+- **Samuel Ernesto López Viña** (GitHub: `Samy-2009`) — App development, blocks architecture, and AI integration. For *Medicheck*, developed collaboratively with two classmates at Colegio Americano de Tabasco.
+
+Note: API credentials from the original builds have been rotated/removed before publishing.
